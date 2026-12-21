@@ -1,0 +1,48 @@
+body {
+    color: #c62b2b;
+    background: linear-gradient(orange, gold) no-repeat;
+    justify-content: center;
+    align-items: center;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#headline {
+    display: block;
+    width: fit-content;
+    margin: 16px auto;
+    font-size: min(70px);
+}
+
+#hangButton {
+    padding: 15px;
+    background: linear-gradient(orange, gold) no-repeat;
+    border-radius: 12px;
+    margin: 16px auto;
+    width: fit-content;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
