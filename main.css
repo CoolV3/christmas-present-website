@@ -3,6 +3,10 @@ body {
     background: linear-gradient(orange, gold) no-repeat;
     justify-content: center;
     align-items: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow: hidden;
 }
 
 #tree {
@@ -45,4 +49,78 @@ body {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+#inputs input {
+    padding: 5px;
+    border-radius: 5px
+}
+#inputs textarea {
+    padding: 5px;
+    border-radius: 5px
+}
+
+#inputs {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    padding: 2px
+}
+
+#submitButton {
+    padding: 15px;
+    background: linear-gradient(orange, gold) no-repeat;
+    border-radius: 12px;
+    margin: 16px auto;
+    width: fit-content;
+}
+
+#formCancel {
+    padding: 15px;
+    background: linear-gradient(red, darkred) no-repeat;
+    border-radius: 12px;
+    margin: 16px auto;
+    width: fit-content;
+}
+
+#readBox[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+#readBox button {
+    padding: 15px;
+    background: linear-gradient(orange, gold) no-repeat;
+    border-radius: 12px;
+    margin: 16px auto;
+    width: fit-content;
 }
