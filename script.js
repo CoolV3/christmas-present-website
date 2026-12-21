@@ -43,7 +43,7 @@ function showGift(gift) {
     image.style.top = gift.y + "%";
 
     image.addEventListener("click", function () {
-        readGift.src = gift.picture;
+        readGift.src = `./art/${gift.picture}`;
         readMessage.textContent = gift.message;
         readName.textContent = "from " + gift.name;
         readBox.showModal();
