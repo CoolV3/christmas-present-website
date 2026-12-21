@@ -37,7 +37,7 @@ let placing = false;
 
 function showGift(gift) {
     const image = document.createElement("img");
-    image.src = `/art/${gift.picture}`
+    image.src = `./art/${gift.picture}`
     image.className = "gift";
     image.style.left = gift.x + "%";
     image.style.top = gift.y + "%";
